@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Словник термінів у сфері штучного інтелекту</title>
+<meta name="description" content="Презентація та український словник 50 термінів у сфері штучного інтелекту. Владислав Гаркуша, ХАІ, група 316.">
+<style>
+:root{--blue:#254df5;--ink:#11131b;--gray:#575d6c;--light:#d8dce6;--bg:#f9faff;--pad:5.4vw;--space:clamp(16px,2.6vw,50px);font-family:"Arial","Helvetica Neue",sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{background:radial-gradient(ellipse 42% 64% at 79% 51%,#eaf0ff88,transparent),linear-gradient(113deg,#fcfcff 5%,#f6f8ff 98%)}
+button,input{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+button{border:0;background:transparent;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.6em;transition:color .17s,background .17s,border-color .17s}
+button:hover:not(:disabled),a:hover{color:var(--blue)}
+button:disabled{cursor:default;color:#a7adba}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #6784ff;outline-offset:4px}
+button svg,svg.icon{width:1.3em;height:1.3em;flex:none}
+button[hidden],[hidden]{display:none!important}
+button,a,input{-webkit-tap-highlight-color:transparent}
+#deck{display:grid;grid-template-rows:auto 1fr auto;min-height:100vh;min-height:100dvh;padding:0 var(--pad);overflow:clip}
+header,footer,nav,.row,.actions,.brand,.by,.progress,.footnav{display:flex;align-items:center}
+header,footer{justify-content:space-between;z-index:2}
+header{height:clamp(80px,11.8vh,135px)}
+.brand{font-weight:700;font-size:clamp(1.22rem,1.55vw,2rem);letter-spacing:-.05em;gap:12px}
+.brand svg{color:var(--blue);width:1.75em;height:1.75em}
+nav{gap:clamp(22px,2.7vw,52px);font-size:clamp(1rem,1.18vw,1.35rem);font-weight:500}
+nav button{min-height:44px}
+nav button:last-child{position:relative;margin-left:.3em}
+nav button:last-child:before{position:absolute;content:"";height:1.5em;left:calc(-1.35vw - .15em);border-left:1px solid var(--light)}
+nav button:last-child svg{width:1.42em;height:1.42em}
+kbd{font: .85em Arial;border:1px solid var(--light);border-radius:5px;color:var(--gray);padding:.13em .49em;margin-left:-.2em}
+#stage{align-self:stretch;display:grid;position:relative;outline:0;min-width:0}
+#stage>section{animation:arrive .36s ease-out}
+@keyframes arrive{from{opacity:.1;transform:translateY(7px)}}
+.cover{display:flex;align-items:center;position:relative;padding:4.5vh 0}
+.copy{position:relative;z-index:1}
+h1{font-weight:600;font-size:min(5.32vw,10.4vh);line-height:1.04;letter-spacing:-.049em}
+h1 span{display:block;white-space:nowrap}
+em{font-style:normal;color:var(--blue)}
+.by{color:var(--gray);font-size:clamp(1.05rem,1.45vw,1.7rem);margin:clamp(22px,3.5vh,45px) 0 clamp(32px,5.5vh,68px);gap:.8em;letter-spacing:-.018em}
+.by b{width:4px;height:4px;border-radius:50%;background:#82899a}
+.actions{gap:14px;flex-wrap:wrap}
+.btn,.circle{font-weight:500;font-size:clamp(1rem,1.22vw,1.4rem);border:1px solid #c9cfde;border-radius:100px;padding:0 1.52em;height:3.28em;white-space:nowrap;letter-spacing:-.012em}
+.btn:hover:not(:disabled),.circle:hover:not(:disabled){background:#edf1ff;border-color:#94a7ff}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+.btn.primary:hover:not(:disabled){background:#163bd6;border-color:#163bd6;color:white}
+.btn.primary svg{width:1.05em}
+#art{width:min(52vw,84vh);aspect-ratio:1;position:absolute;left:75%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+#art canvas{width:100%;height:100%;display:block;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:rotate(-3deg)}to{transform:rotate(5deg) scale(1.025)}}
+footer{height:clamp(98px,14.8vh,174px);gap:3vw}
+.counter{display:flex;gap:.65em;align-items:baseline;font-size:clamp(1rem,1.22vw,1.4rem);font-variant-numeric:tabular-nums;color:#656d81}
+.counter strong{color:var(--ink);font-size:1.28em;letter-spacing:-.035em}
+.counter i{font-style:normal;color:#a6adbf}
+.progress{flex:1;gap:.55vw}
+.progress button{height:42px;flex:1;min-width:0}
+.progress button:before{content:'';height:4px;width:100%;border-radius:3px;background:#dce1ec}
+.progress .past:before{background:#a8b9ff}
+.progress button[aria-current]:before,.progress button:hover:before{background:var(--blue)}
+.footnav{gap:12px}
+.circle{width:3em;height:3em;padding:0;flex-shrink:0}
+.circle:disabled{border-color:#dde0ea}
+.circle svg{width:1.4em;height:1.4em}
+.chapter,.test,.credits{display:grid;grid-template-columns:43% 50%;gap:7%;align-items:center;padding:4vh 0}
+.kicker{color:var(--blue);font-size:clamp(.9rem,1.1vw,1.3rem);letter-spacing:.09em;font-weight:700;text-transform:uppercase;margin-bottom:1.3em}
+h2{font-size:clamp(2.6rem,4.55vw,6rem);line-height:1.04;letter-spacing:-.053em;text-wrap:balance}
+.lead{font-size:clamp(1.18rem,1.64vw,2.2rem);line-height:1.45;letter-spacing:-.019em;color:var(--gray);margin:1.15em 0 1.65em;max-width:34em}
+.termBlock{border-top:1px solid var(--light);padding:clamp(16px,2.6vh,36px) 0}
+.termBlock:last-child{border-bottom:1px solid var(--light)}
+.termBlock h3,.result h3{letter-spacing:-.025em;font-size:clamp(1.3rem,1.85vw,2.4rem);margin:0 0 .4em;color:var(--blue)}
+.termBlock p,.result p,.notes p,.feedback{color:#424858;font-size:clamp(1.06rem,1.4vw,1.75rem);line-height:1.42}
+.notes p{margin-bottom:1.1em}
+.notes{border-left:1px solid var(--light);padding:1.3em 0 1.3em 3vw}
+a{color:var(--blue);text-underline-offset:.2em}
+.test h2{font-size:clamp(2rem,3.25vw,5rem);line-height:1.12}
+.options{display:grid;gap:12px}
+.options button,.contents button{width:100%;text-align:left;justify-content:flex-start;padding:.85em 1em;border:1px solid var(--light);border-radius:16px;font-size:clamp(1.06rem,1.45vw,1.8rem)}
+.options button:hover:not(:disabled),.contents button:hover,.contents [aria-current]{background:#edf1ff;color:var(--blue);border-color:#96aafa}
+.options button:disabled{color:var(--gray)}
+.options button.good{background:#e0f7ed;border-color:#4ca980;color:#145e48}
+.options button.bad{background:#fff1f0;border-color:#e6a29b;color:#932518}
+.feedback:not(:empty){margin:1em 0}
+dialog{background:var(--bg);color:inherit;border:0;border-radius:26px;width:min(780px,94%);max-height:90dvh;padding:0;box-shadow:0 20px 120px #0c1e5425}
+dialog::backdrop{background:#10172955;backdrop-filter:blur(6px)}
+body:has(dialog[open]){overflow:hidden}
+.panel{display:flex;flex-direction:column;max-height:89dvh;padding:clamp(20px,3vw,38px)}
+.row{justify-content:space-between;gap:12px}
+.panel h2{font-size:clamp(1.7rem,2.4vw,2.6rem);letter-spacing:-.04em}
+.panel .circle{font-size:.93rem}
+.scroll{overflow:auto;overscroll-behavior:contain;padding:6px;margin:12px -6px -6px}
+.contents{display:grid;gap:8px}
+.contents button{font-size:1.1rem;border-radius:12px;padding:.78em .9em}
+.contents button span{font-size:.92rem;color:var(--blue);font-variant-numeric:tabular-nums;margin-right:10px}
+#search{display:flex;align-items:center;gap:8px;background:white;border:1px solid #b7c0d6;padding:0 14px;border-radius:14px;margin:20px 0 10px;min-height:52px}
+#search:focus-within{border-color:var(--blue)}
+#search input{width:100%;outline:none;border:0;background:transparent;font-size:1.08rem;padding:.8em .35em;min-width:0}
+#stats{font-size:.94rem;color:var(--gray);margin-top:5px}
+.result{border-top:1px solid var(--light);padding:18px 0}
+.result h3{font-size:1.21rem}
+.result p,.empty{font-size:1.06rem;line-height:1.45}
+@media(max-width:850px) and (orientation:portrait), (max-width:650px){
+:root{--pad:6vw}
+header{height:74px}.brand{font-size:1.18rem;gap:8px}nav{gap:18px}nav button:last-child{margin:0}nav button:last-child:before,nav span,nav kbd{display:none}
+nav button{min-width:28px}nav button svg{width:1.4em;height:1.4em}
+.cover{flex-direction:column;justify-content:center;align-items:center;padding:0 0 16px;gap:1vh}
+#art{position:relative;top:auto;left:auto;transform:none;width:clamp(235px,min(89vw,41dvh),490px);margin:-2.5vh 0 -1.4vh;order:-1}
+.copy{text-align:center}
+h1{font-size:min(9.62vw,7.1dvh);line-height:1.055}
+.by,.actions{justify-content:center}
+.by{margin:2.7vh 0 3.8vh;font-size:clamp(1rem,3.8vw,1.3rem);gap:.55em}
+.actions{gap:10px}
+.btn{padding:0 1.1em;height:3.05em;gap:.45em}
+footer{height:80px;gap:5vw}.progress{gap:4px}.progress button:before{height:3px}
+.counter{gap:.36em;font-size:.94rem}
+.footnav{gap:7px}.circle{height:2.7em;width:2.7em}
+.chapter,.test,.credits{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:28px;padding:26px 0 12px}
+.kicker{margin-bottom:14px}
+h2{font-size:clamp(2.2rem,8vw,3.5rem)}
+.lead{margin:.8em 0 1.2em;font-size:1.13rem}
+.termBlock{padding:16px 0}
+.termBlock h3{font-size:1.27rem}
+.notes{padding:0;border:0}
+}
+@media(max-width:380px){.actions{gap:8px}.btn{font-size:1rem;padding:0 .83em}nav{gap:12px}.by{font-size:1rem}#art{width:230px}h1{font-size:9.5vw}}
+@media(max-height:590px) and (orientation:landscape){header,footer{height:64px}.cover{padding:12px 0}.by{margin:14px 0 20px}.btn{height:2.7em}.chapter,.test,.credits{padding:18px 0}.termBlock{padding:12px 0}h2{font-size:2rem}.lead{font-size:1.1rem}#art{width:min(50vw,82vh)}}
+.viz{margin:-.45em 0 1.8em;display:grid;gap:1em}
+.track{display:flex;gap:4px;height:16px}
+.track span{border-radius:4px;background:var(--blue)}
+.track span:nth-child(2){background:#7794ff}
+.track span:nth-child(3){background:#bac9ff}
+.viz .row{font-size:clamp(1rem,1.2vw,1.45rem);color:var(--gray);flex-wrap:wrap;gap:.6em}
+.viz .row b{color:var(--blue)}
+.viz .scale{display:flex;gap:4px;align-items:center;margin-top:.6em}
+.scale b{border-radius:4px;background:var(--blue);width:6%;height:1.22em}
+.scale i{border-radius:4px;background:#dce2f1;width:6%;height:1.22em}
+@media(min-width:851px) and (max-height:680px){.viz{gap:.5em;margin-bottom:1em}.lead{margin:.8em 0 1.3em}.kicker{margin-bottom:.9em}}
+@media(max-width:650px){.chapter{padding:15px 0;gap:20px}.chapter .btn{display:none}.chapter .lead{margin-bottom:0}.viz{margin:1.35em 0 .5em}.viz .row{gap:.3em}.termBlock p{font-size:1.03rem}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="deck">
+<header>
+<button class="brand" data-go="0" aria-label="Лексикон ШІ, на початок"><svg viewBox="0 0 44 44" aria-hidden="true" id="mark"></svg>Лексикон ШІ</button>
+<nav aria-label="Інструменти">
+<button data-menu aria-label="Зміст" title="Зміст" id="menuBtn"></button>
+<button data-search aria-label="Пошук" title="Пошук у словнику" id="findBtn"></button>
+<button id="wide" aria-label="На весь екран" title="На весь екран"></button>
+</nav>
+</header>
+<main id="stage" tabindex="-1"></main>
+<footer>
+<div class="counter"><strong id="number">01</strong><i>/</i><span id="total"></span></div>
+<div class="progress" aria-label="Слайди"></div>
+<div class="footnav"><button id="back" class="circle" title="Попередній слайд" aria-label="Попередній слайд"></button><button id="next" class="circle" title="Наступний слайд" aria-label="Наступний слайд"></button></div>
+</footer>
+</div>
+<dialog id="modal" aria-labelledby="name"><div class="panel">
+<div class="row"><h2 id="name"></h2><button class="circle" id="exit" aria-label="Закрити"></button></div>
+<label id="search"><input type="search" id="query" placeholder="Знайти термін або визначення" autocomplete="off" aria-label="Знайти термін або визначення"></label>
+<p id="stats" aria-live="polite"></p><div class="scroll" id="results"></div>
+</div></dialog>
+<div id="announce" aria-live="polite" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;top:0"></div>
+<script>
+const terms=[["Автоматизоване прийняття рішень","застосування комп’ютерних засобів для ухвалення рішень за обмеженої участі людини."],["Автоматичне машинне навчання","автоматизація добору моделей, їхніх налаштувань та підготовки ознак для навчання."],["Автоматичне прийняття рішень","ухвалення рішень комп’ютерною системою без залучення людини."],["Автономність","спроможність ШІ діяти без безпосереднього керування з боку людини."],["Агент","програмна сутність, яка сприймає середовище та діє для досягнення поставленої мети."],["Адаптивність","здатність ШІ змінювати свою поведінку відповідно до нових умов і даних."],["Аугментація даних","розширення навчальної вибірки за допомогою перетворень наявних прикладів."],["Безпека ШІ","захищеність системи від загроз її функціонуванню, даним і параметрам моделі."],["Бенчмарк","уніфікований спосіб порівняння моделей за результатами виконання тестових завдань."],["Валідаційні дані","вибірка для добору налаштувань та проміжної перевірки моделі під час розроблення."],["Велика мовна модель (ВММ)","мовна модель глибокого навчання, підготовлена на масштабному масиві даних."],["Великі дані","масиви інформації, для опрацювання яких потрібні спеціальні технології та значні обчислювальні ресурси."],["Відтворюваність","можливість одержати близькі результати за незмінних даних, методів, налаштувань і умов експерименту."],["Генеративний штучний інтелект","ШІ, призначений для створення нового текстового, візуального, звукового та іншого вмісту."],["Генерування, доповнене пошуком","формування відповіді мовною моделлю з використанням відомостей, знайдених у зовнішніх джерелах."],["Дипфейк (глибока підробка)","створений або змінений засобами ШІ матеріал, що оманливо імітує реальні об’єкти, людей чи події."],["Ембединги","числові вектори, якими представляють об’єкти, зокрема слова й документи."],["Життєвий цикл системи ШІ","сукупність стадій існування системи від проєктування до припинення її експлуатації."],["Запит (промпт)","вказівка або завдання, за якими генеративна модель створює відповідь."],["Інженерія запитів (промпт-інженерія)","добір і вдосконалення формулювань завдань для одержання потрібних результатів від ШІ."],["Істинно позитивне","результат, за якого позитивний прогноз моделі відповідає фактичному позитивному класу."],["Класифікація","визначення належності об’єкта до заданого класу за його ознаками."],["Кластеризація","поділ сукупності об’єктів на групи за подібністю їхніх ознак."],["Комп’ютерний зір","напрям ШІ, що працює із зображеннями та іншими видами візуальної інформації."],["Контекстне вікно","граничний обсяг токенів, доступних мовній моделі в межах одного контексту обробки."],["Контрольованість","можливість уповноваженого суб’єкта керувати функціонуванням системи ШІ та втручатися в нього."],["Ланцюжок міркувань","спосіб постановки завдання мовній моделі з вимогою покрокового викладу розв’язання."],["Машинне навчання","напрям ШІ, у якому поведінку математичних моделей формують шляхом налаштування за даними."],["Машинне навчання з протидією","дослідження атак на моделі та способів забезпечення їхньої захищеності."],["Метадані","відомості про характеристики, структуру чи походження інших даних."],["Міра F1","показник якості класифікації, що є гармонічним середнім прецизійності та повноти."],["Мовна модель","модель, яка оцінює ймовірність мовних послідовностей і може їх генерувати."],["Модель","математичне або програмне представлення з налаштовуваними параметрами, що визначають його поведінку."],["Набір даних (датасет)","зібрана сукупність прикладів для навчання або перевірки алгоритму."],["Навчання без учителя","навчання моделі на прикладах без наперед заданих правильних відповідей."],["Навчання з підкріпленням","вироблення агентом стратегії дій на основі сигналів винагороди від середовища."],["Навчання з учителем","налаштування моделі на прикладах, для яких відомі цільові відповіді."],["Надійність","здатність ШІ виконувати встановлені вимоги протягом визначеного часу без відмов."],["Неструктуровані дані","інформація, для якої не встановлено заздалегідь єдиної формальної схеми організації."],["Обробка природної мови","напрям ШІ, що охоплює комп’ютерний аналіз і генерування людської мови."],["Параметр","величина всередині моделі, значення якої визначається в процесі навчання."],["Повнота (чутливість)","частка фактичних позитивних прикладів, які модель правильно виявила."],["Робастність","здатність моделі зберігати коректність роботи за різних умов."],["Розмічування даних","позначення навчальних прикладів відповідними класами або іншими цільовими значеннями."],["Структуровані дані","інформація, впорядкована відповідно до визначеної схеми."],["Тестові або випробувальні дані","окрема вибірка для незалежної підсумкової перевірки якості навченої моделі."],["Токен","одиниця поділу тексту, якою оперує мовна модель."],["Тонке налаштування","додаткове навчання готової моделі на цільових даних для конкретної задачі."],["Точність (прецизійність)","частка правильних позитивних передбачень серед усіх позитивних передбачень моделі."],["Тренувальні дані","приклади, на основі яких підбирають параметри моделі під час навчання."]];
+const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,'0');
+const icons={
+menu:'<rect x="3" y="3" width="7" height="7" rx="1.45"/><rect x="14" y="3" width="7" height="7" rx="1.45"/><rect x="3" y="14" width="7" height="7" rx="1.45"/><rect x="14" y="14" width="7" height="7" rx="1.45"/>',
+search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
+full:'<path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/>',
+small:'<path d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>',
+play:'<path fill="currentColor" d="M5 4c0-1.5 1.6-2.2 2.8-1.5l12 7.9c1.2.8 1.2 2.4 0 3.2l-12 7.9C6.6 22.2 5 21.5 5 20Z" stroke="none"/>',
+book:'<path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>',
+close:'<path d="M5 5l14 14M19 5 5 19"/>',
+back:'<path d="m15 5-7 7 7 7"/>',next:'<path d="m9 5 7 7-7 7"/>',
+home:'<path d="M3 11 12 3l9 8v10h-7v-7h-4v7H3Z"/>'
+};
+const icon=k=>'<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">'+icons[k]+'</svg>';
+$('#mark').innerHTML=Array.from({length:16},(_,i)=>'<path transform="rotate('+i*22.5+' 22 22)" fill="currentColor" d="M20.3 1h3.4l-.65 15h-2.1Z"/>').join('');
+$('#menuBtn').innerHTML=icon('menu')+'<span>Зміст</span>';
+$('#findBtn').innerHTML=icon('search')+'<span>Пошук</span><kbd>/</kbd>';
+$('#search').insertAdjacentHTML('afterbegin',icon('search'));
+const wide=$('#wide'),stage=$('#stage'),modal=$('#modal'),query=$('#query'),results=$('#results');
+function screenLabel(){
+const on=!!document.fullscreenElement;
+wide.innerHTML=icon(on?'small':'full');
+wide.title=on?'Вийти з повноекранного режиму':'На весь екран';
+wide.setAttribute('aria-label',wide.title);
+}
+wide.hidden=!document.fullscreenEnabled;screenLabel();
+wide.onclick=async()=>{try{await(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen())}catch{wide.hidden=true}};
+document.addEventListener('fullscreenchange',screenLabel);
+$('#back').innerHTML=icon('back');$('#next').innerHTML=icon('next');$('#exit').innerHTML=icon('close');
+const chapters=[
+['Як навчається модель','Основні поняття','Поштовий фільтр аналізує тисячі листів. Під час навчання він підбирає вагу кожної ознаки, наприклад наявності певних слів у темі листа.',[27,32,40]],
+['Як готують дані','Підготовка даних','Зберемо листи й позначимо кожен як «спам» або «не спам». Текст листа стане прикладом, а час надсилання та адреса відправника — метаданими.',[33,43,29]],
+['Навіщо ділити вибірку','Перевірка моделі','Із 1 000 листів візьмемо 700 для навчання, 150 для добору налаштувань і ще 150 відкладемо до фінальної перевірки. Жоден лист не повторюється в різних вибірках.',[49,9,45]],
+['Як групують листи','Методи навчання','Якщо назви категорій уже відомі, фільтр може віднести лист до однієї з них. Якщо категорій немає, модель може сама знайти групи схожих листів.',[36,21,22]],
+['Точність і повнота','Оцінювання якості','Фільтр позначив 10 листів як спам. Із них 8 справді були спамом. Загалом у пошті було 16 спам-листів.',[20,48,41]],
+['Як модель читає текст','Мова й генерація','«Стисло перекажи цей лист двома реченнями» — це запит. Модель опрацьовує його разом із листом як послідовність токенів і формує відповідь.',[18,46,10]],
+['Хто ухвалює рішення','Людина й ШІ','Фільтр може запропонувати перемістити лист до спаму й чекати підтвердження або зробити це сам. Можливість повернути лист до вхідних дає людині контроль.',[0,2,25]]
+];
+const quiz=[
+['Яку вибірку залишають для підсумкової перевірки моделі?',['Тренувальні дані','Валідаційні дані','Тестові дані'],2,'До фінальної перевірки тестові приклади відкладають, щоб вони не впливали на навчання й добір налаштувань.'],
+['Фільтр знайшов 8 із 16 спам-листів. Чому дорівнює повнота?',['50 %','80 %','100 %'],0,'Повнота дорівнює частці знайденого спаму серед усіх спам-листів. Ділимо 8 на 16 і отримуємо 50 %.'],
+['Як називається поділ листів на групи за схожістю без готових категорій?',['Класифікація','Кластеризація','Розмічування даних'],1,'Кластеризація виявляє групи схожих прикладів. Для класифікації категорії задають заздалегідь.']
+];
+const names=['Титульний слайд',...chapters.map(c=>c[0]),'Перевірте себе','Підсумок і джерело'];
+const total=names.length;
+let page=0,q=0,answers=[];
+$('#total').textContent=pad(total);
+$('.progress').innerHTML=names.map((s,i)=>'<button title="'+s+'" aria-label="'+(i+1)+'. '+s+'" data-go="'+i+'"></button>').join('');
+const book='<button class="btn" data-search>'+icon('book')+'Словник</button>';
+function chart(i){
+if(i===3)return '<div class="viz"><div class="track" aria-hidden="true"><span style="flex:70"></span><span style="flex:15"></span><span style="flex:15"></span></div><div class="row"><span>Навчання <b>70 %</b></span><span>Валідація <b>15 %</b></span><span>Тест <b>15 %</b></span></div></div>';
+if(i===5)return '<div class="viz">'+[10,16].map((n,j)=>'<div><div class="row"><span>'+(j?'Повнота':'Точність')+'</span><b>8 із '+n+' = '+(j?50:80)+' %</b></div><div class="scale" aria-hidden="true">'+'<b></b>'.repeat(8)+'<i></i>'.repeat(n-8)+'</div></div>').join('')+'</div>';
+return ''
+}
+function drawSlide(i){
+if(!i)return '<section class="cover"><div class="copy"><h1><span>Словник термінів</span><span>у сфері <em>штучного</em></span><span><em>інтелекту</em></span></h1><p class="by">Владислав Гаркуша <b></b> Група 316</p><div class="actions"><button class="btn primary" data-go="1">'+icon('play')+'Почати показ</button>'+book+'</div></div><div id="art" aria-hidden="true"><canvas></canvas></div></section>';
+if(i===total-1)return '<section class="credits"><div><div class="kicker">Підсумок</div><h2>Від даних <em>до рішення</em></h2><p class="lead">На прикладі фільтра спаму ми простежили, як модель навчається, як виміряти її помилки та коли людині варто перевірити результат.</p><div class="actions"><button class="btn primary" data-go="0">'+icon('home')+'На початок</button>'+book+'</div></div><div class="notes"><p><b>Владислав Гаркуша</b><br>Група 316<br><a href="https://khai.edu/profil-id-77810" target="_blank" rel="noopener noreferrer">Віртуальні та інтелектуальні технології програмування</a><br>Національний аерокосмічний університет «Харківський авіаційний інститут»<br>Харків, 2026</p><p><b>Джерело словника</b><br><a target="_blank" rel="noopener" href="https://storage.thedigital.gov.ua/files/2/72/389a01ab0cc82040dfe172f94d1af720.pdf">Міністерство цифрової трансформації України (PDF)</a></p><p>Для добору термінів, стислого формулювання визначень і підготовки презентації використано ChatGPT.</p></div></section>';
+if(i===total-2)return '<section class="test" id="test"></section>';
+let [title,tag,lead,ids]=chapters[i-1];
+return '<section class="chapter"><div><div class="kicker">'+tag+'</div><h2>'+title+'</h2><p class="lead">'+lead+'</p>'+chart(i)+'<button class="btn" data-search>'+icon('book')+'Усі 50 термінів</button></div><div>'+ids.map(n=>'<article class="termBlock"><h3>'+terms[n][0]+'</h3><p>'+upper(terms[n][1])+'</p></article>').join('')+'</div></section>';
+}
+function upper(t){return t[0].toUpperCase()+t.slice(1)}
+function showQuiz(){
+const box=$('#test');
+if(q===quiz.length){
+let score=answers.filter((n,i)=>n===quiz[i][2]).length;
+box.innerHTML='<div><div class="kicker">Перевірте себе</div><h2>Правильних відповідей <em>'+score+' із 3</em></h2></div><div><p class="lead">'+(score===3?'Ви розрізняєте вибірки, метрики та способи групування даних.':'У словнику можна ще раз переглянути визначення й повторити тест.')+'</p><div class="actions"><button class="btn primary" data-go="9">До підсумку</button><button class="btn" id="repeat">Повторити</button></div></div>';
+$('#repeat').onclick=()=>{answers=[];q=0;showQuiz()};return}
+const [title,opts,correct,why]=quiz[q],choice=answers[q],done=choice!==undefined;
+box.innerHTML='<div><div class="kicker">Запитання '+(q+1)+' з 3</div><h2>'+title+'</h2></div><div><div class="options">'+opts.map((s,n)=>'<button data-answer="'+n+'" '+(done?'disabled class="'+(n===correct?'good':n===choice?'bad':'')+'"':'')+'>'+s+'</button>').join('')+'</div><p class="feedback" role="status">'+(done?'<b>'+(choice===correct?'Правильно. ':'Правильна відповідь — '+opts[correct]+'. ')+'</b>'+why:'')+'</p>'+(done?'<button id="more" class="btn primary">'+(q===2?'Результат':'Далі')+'</button>':'')+'</div>';
+if(done)$('#more').onclick=()=>{q++;showQuiz();box.querySelector('button').focus({preventScroll:true})};
+else box.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{answers[q]=Number(b.dataset.answer);showQuiz();$('#more').focus({preventScroll:true})})
+}
+function go(i){
+if(i<0||i>=total)return;
+if(modal.open)modal.close();page=i;
+stage.innerHTML=drawSlide(i);if(!i)artwork();if(i===total-2)showQuiz();
+$('#number').textContent=pad(i+1);$('#back').disabled=!i;$('#next').disabled=i===total-1;
+document.querySelectorAll('.progress button').forEach((b,j)=>{b.classList.toggle('past',j<i);if(i===j)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+$('#announce').textContent='Слайд '+(i+1)+' із '+total+'. '+names[i];window.scrollTo(0,0);
+}
+const norm=s=>s.toLocaleLowerCase('uk').replace(/[’ʼ`']/g,'').replace(/\s+/g,' ').trim();
+function filter(){
+const s=norm(query.value),list=terms.filter(([a,b])=>norm(a+' '+b).includes(s));
+$('#stats').textContent=s?'Знайдено '+list.length+' із 50':'50 термінів за абеткою';
+results.innerHTML=list.map(([a,b])=>'<article class="result"><h3>'+a+'</h3><p>'+upper(b)+'</p></article>').join('')||'<p class="empty">Збігів немає. Спробуйте коротше слово або частину терміна.</p>';
+results.scrollTop=0;
+}
+function openPanel(search){
+$('#name').textContent=search?'Словник термінів':'Зміст презентації';
+$('#search').hidden=$('#stats').hidden=!search;results.classList.toggle('contents',!search);
+if(search){query.value='';filter()}else results.innerHTML=names.map((s,i)=>'<button data-go="'+i+'" '+(i===page?'aria-current="step"':'')+'><span>'+pad(i+1)+'</span>'+s+'</button>').join('');
+modal.showModal();results.scrollTop=0;if(search)query.focus();else results.querySelector('[aria-current]').focus();
+}
+query.oninput=filter;
+$('#exit').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal)modal.close()};
+document.addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;
+if(b.hasAttribute('data-go'))go(Number(b.dataset.go));
+else if(b.hasAttribute('data-menu'))openPanel(false);
+else if(b.hasAttribute('data-search'))openPanel(true);
+});
+$('#next').onclick=()=>go(page+1);$('#back').onclick=()=>go(page-1);
+document.addEventListener('keydown',e=>{
+if(modal.open&&e.key==='Escape'){e.preventDefault();modal.close();return}
+if(modal.open||e.ctrlKey||e.metaKey||e.altKey)return;
+if(['ArrowRight','PageDown','ArrowLeft','PageUp','Home','End','/'].includes(e.key))e.preventDefault();
+if(e.key==='/')openPanel(true);
+if(['ArrowRight','PageDown'].includes(e.key))go(page+1);
+if(['ArrowLeft','PageUp'].includes(e.key))go(page-1);
+if(e.key==='Home')go(0);if(e.key==='End')go(total-1);
+});
+let start;
+stage.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+stage.addEventListener('touchend',e=>{
+if(!start||modal.open||e.touches.length)return;let t=e.changedTouches[0],dx=t.clientX-start.clientX,dy=t.clientY-start.clientY;
+if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*2)go(page+(dx<0?1:-1));start=null
+},{passive:true});
+let cache;
+function artwork(){
+const canvas=$('#art canvas'),g=canvas.getContext('2d');
+canvas.width=canvas.height=1600;
+if(cache){g.drawImage(cache,0,0);return}
+const {sin,cos,PI,pow,abs}=Math,tau=2*PI;
+let seed=58;
+function rand(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}
+g.scale(2,2);g.translate(400,403);g.rotate(-.39);
+function surface(u,v,noise){
+const r=194+33*sin(3*u+.3)+12*cos(2*u+.5),
+a=106+33*sin(3*u+1.45)+12*cos(5*u+.7)+noise,
+w=v+.5*sin(2*u+1)+.14*cos(3*v+3*u),
+R=r+a*cos(w)+15*sin(2*w+3*u),z=90*sin(2*u-.8)+a*sin(w);
+return [R*cos(u),R*sin(u)*.76-z*.65,R*sin(u)*.65+z*.76]
+}
+function dot(x,y,r){g.fillRect(x-r/2,y-r/2,r,r)}
+g.fillStyle='#1647fa';
+for(let i=0;i<12800;i++){
+let u=rand()*tau,v=rand()*tau,[x,y,z]=surface(u,v,0);
+const s=pow(rand(),2)*96;
+g.globalAlpha=.16+rand()*.58;
+dot(x+(rand()+rand()-1)*s*1.7,y+(rand()+rand()-1)*s*1.7,.6+rand()*1.7)
+}
+for(let j=0;j<184;j++){
+const phase=j*tau/184;
+let ox,oy;
+g.strokeStyle='#264fff';g.lineWidth=.54;g.beginPath();
+for(let i=0;i<=540;i++){
+let u=i*tau/540,v=phase+u*2+.42*sin(3*u+phase);
+let [x,y,z]=surface(u,v,0);
+if(!i)g.moveTo(x,y);else g.lineTo(x,y);
+let f=.5+z/700;
+g.fillStyle=z>55?'#0c39eb':'#3159ff';
+g.globalAlpha=.34+f*.54;dot(x,y,.8+f*1.22)
+}
+g.globalAlpha=.2;g.stroke();
+}
+g.fillStyle='#063cf1';
+for(let i=0;i<24000;i++){
+let u=rand()*tau,v=rand()*tau,[x,y,z]=surface(u,v,(rand()+rand()-1)*19);
+g.globalAlpha=.3+rand()*.62;dot(x,y,.7+rand()*1.48)
+}
+cache=canvas
+}
+go(0);
+</script>
+</body>
+</html>
